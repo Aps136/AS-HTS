@@ -2,17 +2,6 @@
 
 **A CloudSim-based extension for priority scheduling with waiting-time escalation**
 
-Cloud Computing Mini Project (ICT 4441), School of Computer Engineering, Manipal Institute of Technology
-
-| Project contributors |
-|---|
-| K. V. Aparna Karanth |
-| K. V. Ananth Karantha |
-| Tejas K Rao |
-| Amith U Nayak |
-
----
-
 ## 1. What this project does
 
 The project simulates a heterogeneous cloud datacenter in **CloudSim 3.0.3**. Tasks (cloudlets) arrive over time with different lengths, priorities (HIGH / MEDIUM / LOW) and SLA deadlines. It compares **six schedulers** on identical workloads:
@@ -199,11 +188,3 @@ Details, pseudocode and design rationale are in [`docs/DESIGN.md`](docs/DESIGN.m
 | `python3` not found on Windows | Use `python analysis\plot_results.py …` |
 | You change Java code and nothing happens | Re-run `scripts/build.sh` (`run.sh` only builds when `build/` is missing) |
 | Opening in IntelliJ / Eclipse | Import as a Maven project (`pom.xml`), or add `lib/cloudsim-3.0.3-core.jar` as a library and mark `src/main/java` as the source root. The main class is `edu.manipal.ashts.Main`, with program argument `demo`. |
-
----
-
-## 9. Credits and licences
-
-* **CloudSim 3.0.3** — CLOUDS Lab, University of Melbourne (GPL). `lib/cloudsim-3.0.3-core.jar` was compiled from the official `Cloudslab/cloudsim` tag `cloudsim-3.0.3`. The `power` package and `MathUtil` were left out because they need Apache Commons Math and this project doesn't use them.
-* Baseline algorithms adapted from **Silver-T/CloudSim-Algorithm-Project** (priority escalation formula) and **Ravikisha/CloudSim-Examples** (FCFS, SJF, RR, Genetic).
-* GoCJ job-size bands: A. Hussain and M. Aleem, "GoCJ: Google Cloud Jobs Dataset for Distributed and Cloud Computing Infrastructures", *Data*, 3(4), 38, 2018.
