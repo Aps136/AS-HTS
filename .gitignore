@@ -1,0 +1,13 @@
+build/
+results_quick/
+results/single/
+results/tasks/
+results_demo/
+analysis.zip
+analysis/__pycache__/
+*.py[cod]
+__pycache__/
+*.class
+.idea/
+*.iml
+target/
